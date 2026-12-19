@@ -1,0 +1,6 @@
+*.tfstate*
+.terraform/
+.DS_Store
+*.pdf
+*.docx
+kubeconfig*
