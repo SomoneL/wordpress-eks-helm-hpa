@@ -6,7 +6,7 @@ This is the follow-up to my [LAMP lift and shift](https://github.com/SomoneL/AWS
 
 ## Architecture
 
-<!-- Add a diagram here: docs/architecture.png -->
+![Architecture](docs/architecture.png)
 
 | Layer | Tool | What it does |
 |---|---|---|
